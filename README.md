@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/pratham11-uk/dsa-journey/tree/master/0066-plus-one) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/pratham11-uk/dsa-journey/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/pratham11-uk/dsa-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0455-assign-cookies](https://github.com/pratham11-uk/dsa-journey/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/pratham11-uk/dsa-journey/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/pratham11-uk/dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0875-koko-eating-bananas](https://github.com/pratham11-uk/dsa-journey/tree/master/0875-koko-eating-bananas) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/pratham11-uk/dsa-journey/tree/master/0451-sort-characters-by-frequency) |
+| [0455-assign-cookies](https://github.com/pratham11-uk/dsa-journey/tree/master/0455-assign-cookies) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/pratham11-uk/dsa-journey/tree/master/0031-next-permutation) |
 | [0151-reverse-words-in-a-string](https://github.com/pratham11-uk/dsa-journey/tree/master/0151-reverse-words-in-a-string) |
+| [0455-assign-cookies](https://github.com/pratham11-uk/dsa-journey/tree/master/0455-assign-cookies) |
 ## Sliding Window
 |  |
 | ------- |
@@ -92,4 +95,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/pratham11-uk/dsa-journey/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/pratham11-uk/dsa-journey/tree/master/0232-implement-queue-using-stacks) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/pratham11-uk/dsa-journey/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/pratham11-uk/dsa-journey/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
