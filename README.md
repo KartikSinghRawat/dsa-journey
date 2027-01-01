@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/pratham11-uk/dsa-journey/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/pratham11-uk/dsa-journey/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/pratham11-uk/dsa-journey/tree/master/0560-subarray-sum-equals-k) |
+| [0860-lemonade-change](https://github.com/pratham11-uk/dsa-journey/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/pratham11-uk/dsa-journey/tree/master/0875-koko-eating-bananas) |
 ## Math
 |  |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/pratham11-uk/dsa-journey/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/pratham11-uk/dsa-journey/tree/master/0860-lemonade-change) |
 ## Quicksort
 |  |
 | ------- |
